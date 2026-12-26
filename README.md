@@ -2215,6 +2215,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tiles](https://freemacsoft.net/tiles/) - Snap and rearrange windows with screen edges, shortcuts, or the menu bar. ![][FREE]
 * [Topit](https://github.com/lihaoyun6/Topit) - Pin any window to the top of your screen [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](https://totalspaces.binaryage.com/) - Workspace manager with hotkeys and spatial overview.
+* [Trail](https://trail.pinyridgelabs.com/) - Search your recent window history and switch back to an open window from the menu bar.
 * [Tungsten Edge](https://tungstenedge.app) - Per-window taskbar and Dock replacement: every open window gets its own labeled card, while single-window apps stay compact icons. [![][OSS]](https://github.com/moonbai-studio/tungsten-edge) ![][FREE]
 * [WindowShade](https://windowshade.aaronlau.me/en/) - Double-click a title bar and the window rolls up into a thin bar where it was; also pinned previews and Picture in Picture. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows-style taskbar with window previews, Alt-Tab between windows, snipping tool and Ctrl shortcuts in one app for people switching from Windows.
