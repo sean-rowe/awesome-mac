@@ -2219,6 +2219,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [WindowShade](https://windowshade.aaronlau.me/en/) - Double-click a title bar and the window rolls up into a thin bar where it was; also pinned previews and Picture in Picture. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows-style taskbar with window previews, Alt-Tab between windows, snipping tool and Ctrl shortcuts in one app for people switching from Windows.
 * [yabai](https://github.com/koekeishiya/yabai) - Keyboard-driven tiling window manager. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
+* [Zones](https://zones.pinyridgelabs.com/) - Create custom window layouts with named, configurable snap zones.
 
 ### Password Management
 
