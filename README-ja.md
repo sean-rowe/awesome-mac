@@ -2191,6 +2191,7 @@ Awesome Mac
 * [WindowShade](https://windowshade.aaronlau.me/en/) - タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。 [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windowsから乗り換えた人向けに、ウィンドウプレビュー付きのWindows風タスクバー、ウィンドウ単位のAlt-Tab、スクリーンショットツール、Ctrlショートカットをひとつにまとめたアプリ。
 * [yabai](https://github.com/koekeishiya/yabai) - キーボード操作中心のタイル型ウィンドウマネージャー。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
+* [Zones](https://zones.pinyridgelabs.com/) - 名前や設定をカスタマイズできるスナップゾーンで独自のウィンドウレイアウトを作成するツール。
 
 ### パスワード管理
 
