@@ -2176,6 +2176,7 @@ Awesome Mac
 * [WindowShade](https://windowshade.aaronlau.me/) - 双击标题栏，窗口就卷成停在原处的一条细栏，再双击展开；另有固定预览和画中画。 [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - 为从 Windows 转到 Mac 的用户打造的一体化应用，提供带窗口预览的 Windows 风格任务栏、按窗口切换的 Alt-Tab、截图工具和 Ctrl 快捷键。
 * [yabai](https://github.com/koekeishiya/yabai) - 键盘驱动的平铺式窗口管理器。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
+* [Zones](https://zones.pinyridgelabs.com/) - 通过可命名、可配置的窗口吸附区域创建自定义窗口布局。
 
 ### 密码管理
 
