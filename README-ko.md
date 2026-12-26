@@ -1808,6 +1808,7 @@ Awesome Mac
 * [WindowShade](https://windowshade.aaronlau.me/en/) - 제목 표시줄을 두 번 클릭하면 창이 그 자리에서 얇은 막대로 말려 올라갑니다. 고정 미리보기와 화면 속 화면도 지원합니다. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows에서 넘어온 사용자를 위해 창 미리보기가 있는 Windows 스타일 작업 표시줄, 창 단위 Alt-Tab, 캡처 도구, Ctrl 단축키를 하나로 모은 앱.
 * [yabai](https://github.com/koekeishiya/yabai) - 키보드 중심의 타일링 창 관리자. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
+* [Zones](https://zones.pinyridgelabs.com/) - 이름과 설정을 지정할 수 있는 스냅 영역으로 사용자 지정 창 레이아웃을 만드는 도구.
 
 ### 비밀번호 관리
 
